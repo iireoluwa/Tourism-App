@@ -1,0 +1,3 @@
+class DataService {
+  const DataService();
+}
